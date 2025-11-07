@@ -1,0 +1,232 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #fff;
+      color: #222;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 70px;
+      background: #ffffffcc;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: 700;
+      color: #ff6600;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 35px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -5px;
+      left: 0;
+      background-color: #ff6600;
+      transition: 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 100px;
+      background: linear-gradient(120deg, #fff8f0 40%, #ffe4cc);
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h1 {
+      font-size: 3em;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .hero-text h1 span {
+      color: #ff6600;
+    }
+
+    .hero-text p {
+      color: #666;
+      margin-bottom: 30px;
+      font-size: 1em;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, #ff6600, #ff9900);
+      color: #fff;
+      border: none;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255, 102, 0, 0.4);
+    }
+
+    .hero img {
+      width: 400px;
+      border-radius: 50%;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+      transition: 0.4s;
+    }
+
+    .hero img:hover {
+      transform: scale(1.05);
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      padding: 70px 60px;
+      text-align: center;
+      flex-wrap: wrap;
+      background: #fff;
+    }
+
+    .feature-box {
+      width: 250px;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-10px);
+      background: #fff8f0;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .feature-box img {
+      width: 70px;
+    }
+
+    .feature-box h3 {
+      margin-top: 15px;
+      color: #111;
+      font-size: 1.2em;
+    }
+
+    .feature-box p {
+      color: #666;
+      font-size: 0.9em;
+      margin-top: 8px;
+    }
+    .menu {
+      text-align: center;
+      padding: 90px 50px;
+      background: #fff8f0;
+    }
+
+    .menu h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #111;
+    }
+
+    .menu p {
+      color: #666;
+      margin-bottom: 60px;
+    }
+
+    .menu-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 35px;
+    }
+
+    .menu-item {
+      width: 300px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      background: #fff;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-8px);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+
+    .menu-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .menu-item h4 {
+      margin: 15px;
+      color: #111;
+      font-size: 1.2em;
+    }
+
+    .menu-item p {
+      margin: 0 15px 20px;
+      color: #666;
+      font-size: 0.9em;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #111;
+      color: #fff;
+      font-size: 0.9em;
+      letter-spacing: 0.5px;
+    }
+
+    footer span {
+      color: #ff6600;
+      font-weight: 600;
+    }
